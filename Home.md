@@ -1,0 +1,1 @@
+Welcome to the xsbt-gpg-plugin wiki!
