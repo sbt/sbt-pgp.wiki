@@ -2,8 +2,10 @@ The xsbt-gpg-plugin is used to sign artifacts before publishing them to a maven 
 
 The GPG plugin supports two PGP utilities:  GPG and Bouncy Castle.
 
-If you're already using GPG for encryption and validation, then it's easiest to continue.
-See [Using GPG](https://github.com/jsuereth/xsbt-gpg-plugin/wiki/Using-GPG)
-
-If you have never signed a file and have no idea what GPG or PGP stand for, then [Bouncy Castle](https://github.com/jsuereth/xsbt-gpg-plugin/wiki/Using-Bouncy-Castle) is for you.
+* GPG (command line)
+  * If you're already using GPG for encryption and validation, then it's easiest to continue.
+  * See [Using GPG](https://github.com/jsuereth/xsbt-gpg-plugin/wiki/Using-GPG)
+* Bouncy Castle (pure java)
+  * If you have never signed a file and have no idea what GPG or PGP stand for then you should use BC.
+  * [Bouncy Castle](https://github.com/jsuereth/xsbt-gpg-plugin/wiki/Using-Bouncy-Castle)
 
